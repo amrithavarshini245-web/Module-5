@@ -31,31 +31,31 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-`class Details:
-    def __init__(self, name, age):
-        self.name, self.age = name, age
+    class Details:
+        def __init__(self, name, age):
+            self.name, self.age = name, age
 
 
-class Employee(Details):
-    pass
+    class Employee(Details):
+        pass
 
 
-class Patient(Details):
-    pass
+    class Patient(Details):
+        pass
 
 
-employee = Employee(input("Employee name: "), int(input("Age: ")))
-patient = Patient(input("Patient name: "), int(input("Age: ")))
+    employee = Employee(input("Employee name: "), int(input("Age: ")))
+    patient = Patient(input("Patient name: "), int(input("Age: ")))
 
-print("Employee:", employee.name, employee.age)
-print("Patient:", patient.name, patient.age)`
+    print("Employee:", employee.name, employee.age)
+    print("Patient:", patient.name, patient.age)`
 ## Sample Output
-`Employee name: Ravi
-Age: 30
-Patient name: Meena
-Age: 25
-Employee: Ravi 30
-Patient: Meena 25`
+    Employee name: Ravi
+    Age: 30
+    Patient name: Meena
+    Age: 25
+    Employee: Ravi 30
+    Patient: Meena 25
 
 ## Result
 Thus the python was successfully executed
